@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Poles | Official</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    /* Banner */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+                  url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4') center/cover no-repeat;
+      height: 100vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      letter-spacing: 2px;
+    }
+
+    /* Section spacing */
+    section {
+      padding: 80px 0;
+    }
+
+    footer {
+      background: #111;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">THE POLES</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="pages/fun-facts.html">Fun Fact</a></li>
+        <li class="nav-item"><a class="nav-link" href="pages/gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="pages/form.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= BANNER ================= -->
+<header class="hero">
+  <div class="container">
+    <h1 class="fw-bold">THE POLES</h1>
+    <p class="lead mt-3">
+      An atmospheric wave of sound.<br>
+      From distortion to silence.
+    </p>
+    <a href="#show" class="btn btn-outline-light mt-4 px-4">Upcoming Show</a>
+  </div>
+</header>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="container">
+    <div class="row justify-content-center text-center">
+      <div class="col-md-8">
+        <h2 class="fw-bold mb-4">About The Band</h2>
+        <p class="text-muted">
+          The Poles is a sonic journey driven by deep basslines,
+          reverberated guitars, and immersive atmospheres.
+          Each performance is designed to be felt, not just heard.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SHOW ================= -->
+<section id="show" class="bg-light">
+  <div class="container">
+    <div class="row text-center mb-5">
+      <h2 class="fw-bold">Upcoming Stage</h2>
+      <p class="text-muted">
+        Catch the Frequency: Live
+      </p>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <div class="card shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Secret Show</h5>
+            <p class="card-text text-muted">
+              Location: To Be Announced<br>
+              Countdown: 100 Days Remaining
+            </p>
+            <button class="btn btn-dark">Stay Updated</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery">
+  <div class="container">
+    <div class="row text-center mb-5">
+      <h2 class="fw-bold">Gallery</h2>
+      <p class="text-muted">Moments captured on stage</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="bg-secondary rounded" style="height:250px;"></div>
+      </div>
+      <div class="col-md-4">
+        <div class="bg-secondary rounded" style="height:250px;"></div>
+      </div>
+      <div class="col-md-4">
+        <div class="bg-secondary rounded" style="height:250px;"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer id="contact" class="py-4">
+  <div class="container text-center">
+    <p class="mb-1">© 2026 The Poles</p>
+    <small>All sounds reserved.</small>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
